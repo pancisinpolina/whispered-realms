@@ -1,2 +1,3 @@
 # whispered-realms
 A collection of surreal AI art prompts exploring dreamlike worlds, forgotten myths, and cosmic emotions — perfect for generating ethereal visuals with AI models.
+om 1
