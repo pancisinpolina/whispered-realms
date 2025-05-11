@@ -3,3 +3,4 @@ A collection of surreal AI art prompts exploring dreamlike worlds, forgotten myt
 om 1
 om 2
 om 3
+om 4
